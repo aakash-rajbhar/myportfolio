@@ -31,7 +31,17 @@ export default function Projects() {
                     </Link>
                   </Tooltip>
                   <span className="text-hair">/</span>
-                  <Tooltip label={lang === "en" ? "Check live demo" : "लाइव डेमो देखें"}>
+                  <Tooltip
+                    label={
+                      p.demoKind === "download"
+                        ? lang === "en"
+                          ? "Download the app"
+                          : "ऐप डाउनलोड करें"
+                        : lang === "en"
+                          ? "Check live demo"
+                          : "लाइव डेमो देखें"
+                    }
+                  >
                     <Link href={p.links.demo} target="_blank" className="transition-colors hover:text-fg">
                       {p.labels.demo}
                     </Link>

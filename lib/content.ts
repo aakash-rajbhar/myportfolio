@@ -19,6 +19,7 @@ interface ProjectItem {
   stack: string[];
   links: { code: string; demo: string };
   labels: { code: string; demo: string };
+  demoKind?: "demo" | "download";
 }
 
 interface StackGroup {
@@ -137,7 +138,7 @@ export const content: Record<Lang, Content> = {
     },
     sectionHeadings: {
       work: { title: "Work", note: "3 roles · reverse-chronological" },
-      projects: { title: "Projects", note: "2 shipped" },
+      projects: { title: "Projects", note: "4 shipped" },
       stack: { title: "Stack" },
       education: { title: "Education" },
     },
@@ -217,10 +218,42 @@ export const content: Record<Lang, Content> = {
         links: { code: "https://github.com/aakash-rajbhar/Storage-App", demo: "https://storely-web.vercel.app/" },
         labels: { code: "code", demo: "demo" },
       },
+      {
+        id: "code-editor",
+        name: "Online Code Editor",
+        description:
+          "An online code editor that runs JavaScript, Python, Java, C++ and C, with custom input and execution output.",
+        bullets: [
+          "Judge0 API for sandboxed execution with stdin, stdout and errors.",
+          "Monaco Editor with syntax highlighting and a language switcher.",
+          "Status, time and memory reported for every run.",
+        ],
+        stack: ["React", "Vite", "Tailwind CSS", "Monaco Editor", "Judge0 API"],
+        links: { code: "https://github.com/aakash-rajbhar/Online-Code-Editor", demo: "https://my-online-code-editor.vercel.app" },
+        labels: { code: "code", demo: "demo" },
+      },
+      {
+        id: "pdf-reader",
+        name: "PDF Reader",
+        description:
+          "A cross-platform desktop PDF reader for Windows, macOS and Linux, built with Tauri and React.",
+        bullets: [
+          "Windows, macOS and Linux installers built from one CI pipeline.",
+          "Lazy rendering, LRU cache and prefetch for 1000+ page PDFs.",
+          "Text search with highlighting, tabs, zoom and drag-and-drop.",
+        ],
+        stack: ["React", "TypeScript", "Tauri", "Rust", "PDF.js"],
+        links: {
+          code: "https://github.com/aakash-rajbhar/pdf-reader",
+          demo: "https://github.com/aakash-rajbhar/pdf-reader/releases",
+        },
+        labels: { code: "code", demo: "download" },
+        demoKind: "download",
+      },
     ],
     stackGroups: [
-      { label: "Languages", items: ["JavaScript", "TypeScript", "Python", "Java"] },
-      { label: "Frontend", items: ["Next.js", "React.js", "HTML", "CSS", "Tailwind CSS", "Redux"] },
+      { label: "Languages", items: ["JavaScript", "TypeScript", "Python", "Java", "Rust"] },
+      { label: "Frontend", items: ["Next.js", "React.js", "HTML", "CSS", "Tailwind CSS", "Redux", "Tauri"] },
       { label: "Backend", items: ["Node.js", "Express.js", "Django", "REST APIs", "JWT"] },
       { label: "Database", items: ["MongoDB", "MySQL", "PostgreSQL"] },
       { label: "Tools", items: ["Git/GitHub", "Docker", "AWS", "CI/CD", "Prisma", "Stripe", "Sentry", "Jest"] },
@@ -292,7 +325,7 @@ export const content: Record<Lang, Content> = {
     hero: {
       badge: "काम के लिए उपलब्ध",
       diffPlus1: "फुल-स्टैक, शुरू से आख़िर तक — फ्रंटएंड, बैकएंड, टेस्ट्स, मॉनिटरिंग",
-      diffPlus2: "3 इंटर्नशिप, 2 लॉन्च प्रोडक्ट्स, एक प्रोडक्शन माइग्रेशन",
+      diffPlus2: "3 इंटर्नशिप, 4 लॉन्च प्रोडक्ट्स, एक प्रोडक्शन माइग्रेशन",
       diffMinus: "एक और अधूरा टू-डू ऐप पोर्टफोलियो नहीं",
       bioBefore: "फिलहाल काम कर रहा हूं ",
       bioCompany: "WhatBytes",
@@ -304,7 +337,7 @@ export const content: Record<Lang, Content> = {
     },
     sectionHeadings: {
       work: { title: "अनुभव", note: "3 भूमिकाएं · नवीनतम पहले" },
-      projects: { title: "प्रोजेक्ट्स", note: "2 लॉन्च" },
+      projects: { title: "प्रोजेक्ट्स", note: "4 लॉन्च" },
       stack: { title: "स्टैक" },
       education: { title: "शिक्षा" },
     },
@@ -367,7 +400,7 @@ export const content: Record<Lang, Content> = {
           "मेंटेनेबल और टेस्टेबल बैकएंड कोड के लिए OOP और मॉड्यूलर डिज़ाइन।",
         ],
         stack: ["Next.js", "Node.js", "TypeScript", "JWT", "MongoDB", "Tailwind CSS", "Nodemailer"],
-        links: { code: "#", demo: "#" },
+        links: { code: "https://github.com/aakash-rajbhar/SecureKeep-Password-Manager", demo: "https://securekeep.vercel.app/" },
         labels: { code: "कोड", demo: "डेमो" },
       },
       {
@@ -381,13 +414,45 @@ export const content: Record<Lang, Content> = {
           "एक साथ कई यूज़र्स के लिए बैकएंड परफॉर्मेंस को ऑप्टिमाइज़ किया।",
         ],
         stack: ["Next.js", "Appwrite", "Tailwind CSS"],
-        links: { code: "#", demo: "#" },
+        links: { code: "https://github.com/aakash-rajbhar/Storage-App", demo: "https://storely-web.vercel.app/" },
         labels: { code: "कोड", demo: "डेमो" },
+      },
+      {
+        id: "code-editor",
+        name: "Online Code Editor",
+        description:
+          "एक ऑनलाइन कोड एडिटर जो JavaScript, Python, Java, C++ और C चलाता है, कस्टम इनपुट और एक्सीक्यूशन आउटपुट के साथ।",
+        bullets: [
+          "Judge0 API से सैंडबॉक्स में stdin, stdout और एरर के साथ एक्सीक्यूशन।",
+          "सिंटैक्स हाइलाइटिंग और लैंग्वेज स्विचर वाला Monaco Editor।",
+          "हर रन पर स्टेटस, टाइम और मेमोरी की जानकारी।",
+        ],
+        stack: ["React", "Vite", "Tailwind CSS", "Monaco Editor", "Judge0 API"],
+        links: { code: "https://github.com/aakash-rajbhar/Online-Code-Editor", demo: "https://my-online-code-editor.vercel.app" },
+        labels: { code: "कोड", demo: "डेमो" },
+      },
+      {
+        id: "pdf-reader",
+        name: "PDF Reader",
+        description:
+          "Windows, macOS और Linux के लिए एक क्रॉस-प्लेटफ़ॉर्म डेस्कटॉप PDF रीडर, Tauri और React से बना।",
+        bullets: [
+          "एक ही CI पाइपलाइन से Windows, macOS और Linux इंस्टॉलर।",
+          "1000+ पेज वाली PDF के लिए लेज़ी रेंडरिंग, LRU कैश और प्रीफेच।",
+          "टेक्स्ट सर्च और हाइलाइटिंग, टैब्स, ज़ूम और ड्रैग-एंड-ड्रॉप।",
+        ],
+        stack: ["React", "TypeScript", "Tauri", "Rust", "PDF.js"],
+        links: {
+          code: "https://github.com/aakash-rajbhar/pdf-reader",
+          demo: "https://github.com/aakash-rajbhar/pdf-reader/releases",
+        },
+        labels: { code: "कोड", demo: "डाउनलोड" },
+        demoKind: "download",
       },
     ],
     stackGroups: [
-      { label: "भाषाएं", items: ["JavaScript", "TypeScript", "Python", "Java"] },
-      { label: "फ्रंटएंड", items: ["Next.js", "React.js", "HTML", "CSS", "Tailwind CSS", "Redux"] },
+      { label: "भाषाएं", items: ["JavaScript", "TypeScript", "Python", "Java", "Rust"] },
+      { label: "फ्रंटएंड", items: ["Next.js", "React.js", "HTML", "CSS", "Tailwind CSS", "Redux", "Tauri"] },
       { label: "बैकएंड", items: ["Node.js", "Express.js", "Django", "REST APIs", "JWT"] },
       { label: "डेटाबेस", items: ["MongoDB", "MySQL", "PostgreSQL"] },
       { label: "टूल्स", items: ["Git/GitHub", "Docker", "AWS", "CI/CD", "Prisma", "Stripe", "Sentry", "Jest"] },
