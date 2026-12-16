@@ -47,16 +47,17 @@ export default function GridSpotlight() {
       {/* brighter grid, revealed only inside the cursor spotlight */}
       <div
         ref={ref}
-        className="absolute inset-0 bg-grid-schema bg-[size:44px_44px]"
+        className="absolute inset-0 bg-[size:44px_44px]"
         style={
           {
             "--spot-x": "70%",
             "--spot-y": "50%",
+            backgroundImage:
+              "linear-gradient(to right, rgb(var(--color-fg) / 0.13) 1px, transparent 1px), linear-gradient(to bottom, rgb(var(--color-fg) / 0.13) 1px, transparent 1px)",
             maskImage:
-              "radial-gradient(360px circle at var(--spot-x) var(--spot-y), black, transparent 75%)",
+              "radial-gradient(400px circle at var(--spot-x) var(--spot-y), black, transparent 75%)",
             WebkitMaskImage:
-              "radial-gradient(360px circle at var(--spot-x) var(--spot-y), black, transparent 75%)",
-            filter: "brightness(2.4)",
+              "radial-gradient(400px circle at var(--spot-x) var(--spot-y), black, transparent 75%)",
           } as React.CSSProperties
         }
       />
